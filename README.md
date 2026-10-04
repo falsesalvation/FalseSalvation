@@ -6,17 +6,17 @@
 
 
 
-—      _ _                           ៹ ‹𝟹 *Helloo! Salvation is here but you can call me Anzhel / Lufies for those who don't know me yet. I won't be very interactive guy who talks 24/7 with people due to busy schedule also low movitation to socialize but I do have few exception which is RQ4,Skylar,and **Psychadelie** yes specifically Antii even with DNI status.*
+—      _ _                           ៹ ‹𝟹 *Helloo! Wifies is here but you can call me Anzhel / Lufies / Salvation for those who don't know me yet. I won't be very social guy who talks 24/7 daily with people due to busy schedule also low movitation to socialize but I do have few exception which is RQ4,H7,and **Psychadelie** yes specifically Antii even with DNI status.*
 
 
 
-—     _ _                           × *I'm kind of chill and easy going person if we are like clicked like puzzle pieces you know? but I'm just usually awkward and shy— I won't exactly talk with anyone much plus I get anxious talking to new people as well.*
+—     _ _                           × *I'm kind of chill and easy going person if we are like easily clicked like puzzle pieces you know? but I'm just usually awkward and shy— I won't exactly talk with anyone much plus I get anxious talking to new people as well.*
 
 
 
 —      _ _                           ៹ ‹𝟹 *I block freely because I know u guys won't read my dni ATP but I will say everyone is toxic in their own way. I'm also late reply and accidentally ghosted people for long time because I'm easily drained and have fast social battery drains after interaction sometimes or it's because I was so distracted.*
 
-—      _ _                           ᗢ ﹒ Wouldn't specifically self research for fun because it's morely understanding to myself more? but take it as a possibility or some chance that it might be true that I have PTSD, Symptoms of ED, Hypersexual?, DPD?, Insomnia.
+—      _ _                           ᗢ ﹒ Wouldn't specifically self research for fun because it's morely understanding to myself more? but take it as a possibility or some chance that it might be true that I have PTSD, Symptoms of ED, Hypersexual?, DPD?, Insomnia, and etc.
 
 —    why not go to professional? Inflation. it's expensive and I don't even have money for diagnose or anything. 
 
@@ -31,9 +31,9 @@
 
 ꒷︶°︶ ₊ ˚ʚ`💤`ɞ˚ ₊ ︶°︶꒦
 
-┆꒰`🫧`꒱﹕𝘙𝘘𝘜4𝘙𝘛𝘌𝘛, 𝘚𝘬𝘺𝘭𝘢𝘳/𝘈𝘢𝘳𝘰𝘯, 𝘈𝘯𝘵𝘪 𓂃 . ♡
+┆꒰`🫧`꒱﹕𝘙𝘘𝘜4𝘙𝘛𝘌𝘛, Highstable7, 𝘈𝘯𝘵𝘪 𓂃 . ♡
 
-﹕꒰`💤`꒱﹕~~Sōren?~~ Jei!, Aster, Vinn𓂃 . ♡
+﹕꒰`💤`꒱﹕~~Sōren?~~ Jei!, Aster𓂃 . ♡
 
 ┆꒰`🌊`꒱﹕“ Drop the spyglass, Parrot. ” 𓂃 .♡
 
