@@ -31,9 +31,9 @@
 
 ꒷︶°︶ ₊ ˚ʚ`💤`ɞ˚ ₊ ︶°︶꒦
 
-┆꒰`🫧`꒱﹕𝘙𝘘𝘜4𝘙𝘛𝘌𝘛, Highstable7, 𝘈𝘯𝘵𝘪 𓂃 . ♡
+┆꒰`🫧`꒱﹕𝘙𝘘𝘜4𝘙𝘛𝘌𝘛, Salvatore, 𝘈𝘯𝘵𝘪 𓂃 . ♡
 
-﹕꒰`💤`꒱﹕~~Sōren?~~ Jei!, Aster𓂃 . ♡
+﹕꒰`💤`꒱﹕~~Sōren?~~ Jei!, Cove, Riot𓂃 . ♡
 
 ┆꒰`🌊`꒱﹕“ Drop the spyglass, Parrot. ” 𓂃 .♡
 
