@@ -6,7 +6,7 @@
 
 
 
-ㅤㅤㅤㅤㅤㅤㅤ៹ ‹𝟹 *Greetings.. Wifies is here but you can call me Arkin Salvationist for those who don't know me yet. I won't be a very social guy who talks 24/7 daily with people due to busy schedule also low movitation to socialize but I do have few exception which is RQ4,My friends,and **Psychadelie** yes specifically Antii even with DNI status.*
+ㅤㅤㅤㅤㅤㅤ៹ ‹𝟹 *Greetings.. Wifies is here but you can call me Salvationist for those who don't know me yet. I won't be a very social guy who talks 24/7 daily with people due to busy schedule also low movitation to socialize but I do have few exception which is RQ4,My friends,and **Psychadelie** yes specifically Antii even with DNI status.*
 
 
 
